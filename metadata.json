@@ -1,0 +1,6 @@
+{
+  "name": "Kunal Portfolio",
+  "description": "A minimal, clean, and visually appealing 3D interactive portfolio for Kunal Umap using React, Three.js, and Framer Motion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
